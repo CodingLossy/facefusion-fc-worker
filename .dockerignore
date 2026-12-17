@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!app.py
+!models/
+!models/*.onnx
+!models/*.hash
+!models/SHA256SUMS
